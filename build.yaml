@@ -18,3 +18,8 @@
 #     artifact-name: corne_left_with_studio
 #
 ---
+include:
+  - board: nrfmicro_11
+    shield: splitkb_aurora_corne_left
+  - board: nrfmicro_11
+    shield: splitkb_aurora_corne_right
